@@ -1,0 +1,29 @@
+models:
+  face_detection: opencv_zoo/models/face_detection_yunet
+  face_recognition: opencv_zoo/models/face_recognition_sface
+runtime:
+  camera_index: 0
+  frame_width: 640
+  frame_height: 480
+  recognition_interval: 3
+  score_threshold: 0.9
+  nms_threshold: 0.3
+  top_k: 10
+  cosine_threshold: 0.45
+  debug: true
+known_people:
+- name: 郭茂聪
+  student_id: '202300501227'
+  sample_dir: face_db/GuoMaoCong_202300501227
+- name: 董嘉哲
+  student_id: '202300501231'
+  sample_dir: face_db/DongJiaZhe_202300501231
+- name: 樊佳丽
+  student_id: '202300501215'
+  sample_dir: face_db/樊佳丽_202300501215
+- name: 赵子怡
+  student_id: '202300501125'
+  sample_dir: face_db/赵子怡_202300501125
+authorized_people:
+- name: 樊佳丽
+- name: 董嘉哲

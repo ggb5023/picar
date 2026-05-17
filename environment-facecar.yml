@@ -1,0 +1,11 @@
+name: facecar
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - opencv-python==4.13.0.92
+      - numpy==2.4.4
+      - pillow==12.2.0
+      - pyyaml==6.0.3

@@ -1,0 +1,13 @@
+face_db/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+opencv/data/faces/
+opencv/data/dataset/
+opencv/data/people.json
+opencv/models/*.pkl
